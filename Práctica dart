@@ -1,0 +1,8 @@
+void main() {
+  double numero1 = 3.5;
+  double numero2 = 2.75;
+
+  double suma = numero1 + numero2;
+
+  print('La suma de $numero1 y $numero2 es $suma');
+}
